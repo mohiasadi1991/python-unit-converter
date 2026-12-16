@@ -1,6 +1,6 @@
 
 def convert_length(value, source, target):
-    unit = {
+    units = {
         "m": 1,
         "km": 1000,
         "cm": 0.01,
